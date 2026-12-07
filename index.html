@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d17">
+  <title>CARROM POOL ASSISTANT V1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">CP</span><span><b>CARROM POOL</b><small>ASSISTANT V1</small></span></a>
+      <span class="status"><i></i> PRACTICE MODE</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">SMART PRACTICE COMPANION</div>
+        <h1>Play smarter.<br><span>Practice better.</span></h1>
+        <p>ক্যারম অনুশীলনের জন্য সহজ গাইড ও শট সেটিংস। এটি নিজে থেকে গেম খেলবে না বা অন্য খেলোয়াড়ের বিরুদ্ধে অটোমেশন করবে না।</p>
+        <button class="primary" id="openGame">Open Carrom Pool <span>↗</span></button>
+        <div class="notice" id="gameNotice" role="status">Android ফোনে Carrom Pool ইনস্টল থাকলে বাটনটি দিয়ে খোলার চেষ্টা করবে।</div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><div><div class="eyebrow">CONTROL CENTER</div><h2>Practice setup</h2></div><span class="pill">V1.0</span></div>
+        <div class="mode-grid">
+          <button class="mode-card active" data-mode="Lucky Shot"><span class="mode-icon">✦</span><b>Lucky Shot</b><small>Angle practice</small></button>
+          <button class="mode-card" data-mode="Single Board"><span class="mode-icon">◉</span><b>Single Board</b><small>Single board drills</small></button>
+          <button class="mode-card" data-mode="Double Board"><span class="mode-icon">▦</span><b>Double Board</b><small>Two-board drills</small></button>
+        </div>
+        <div class="panel">
+          <div class="panel-title"><div><span class="eyebrow">SELECTED MODE</span><h3 id="selectedMode">Lucky Shot</h3></div><span class="live-dot">READY</span></div>
+          <label class="range-label" for="angle"><span>Shot angle</span><output id="angleValue">45°</output></label>
+          <input id="angle" type="range" min="0" max="180" value="45">
+          <label class="range-label" for="power"><span>Shot power</span><output id="powerValue">60%</output></label>
+          <input id="power" type="range" min="1" max="100" value="60">
+          <div class="switch-row"><div><b>Guide line</b><small>Practice aiming reference</small></div><label class="switch"><input type="checkbox" id="guide" checked><span></span></label></div>
+          <div class="switch-row"><div><b>Shot notes</b><small>Show your practice reminders</small></div><label class="switch"><input type="checkbox" id="notes" checked><span></span></label></div>
+          <button class="secondary" id="applySettings">Save practice settings</button>
+          <p class="feedback" id="feedback" aria-live="polite">তোমার অনুশীলনের সেটিংস তৈরি আছে।</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><div><div class="eyebrow">QUICK GUIDE</div><h2>How to practice</h2></div></div>
+        <div class="guide-list">
+          <article><span>01</span><div><b>Choose a drill</b><p>Lucky Shot, Single Board অথবা Double Board নির্বাচন করো।</p></div></article>
+          <article><span>02</span><div><b>Set angle and power</b><p>স্লাইডার দিয়ে নিজের অনুশীলনের লক্ষ্য ঠিক করো।</p></div></article>
+          <article><span>03</span><div><b>Practice in the game</b><p>গেমে গিয়ে নিজে শট নাও এবং ফলাফল দেখে সেটিংস পরিবর্তন করো।</p></div></article>
+        </div>
+      </section>
+      <footer><b>CARROM POOL ASSISTANT V1</b><p>Unofficial practice companion. Not affiliated with Miniclip.</p><p>এই ওয়েব অ্যাপ গেমের স্ক্রিন বিশ্লেষণ, কয়েন শনাক্তকরণ, লাইভ ওভারলে বা স্বয়ংক্রিয় শট দেয় না।</p></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
